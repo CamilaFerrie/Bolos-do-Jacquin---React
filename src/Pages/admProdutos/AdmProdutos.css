@@ -126,7 +126,7 @@ form input[type=text] {
     max-width: 360px;
 }
 
-form input[type=button] {
+form button {
     margin: 100px auto 0;
     display: block;
     font-family: var(--fontHanken);
